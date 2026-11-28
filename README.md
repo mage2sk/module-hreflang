@@ -6,6 +6,8 @@ It is used by merchants who run several store views for different languages or c
 
 Product page: [kishansavaliya.com/magento-2-hreflang.html](https://kishansavaliya.com/magento-2-hreflang.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Admin configuration](docs/images/admin-config.png)
 
 ## Features
@@ -177,7 +179,7 @@ The tables `panth_seo_hreflang_group` and `panth_seo_hreflang_member`, the `pant
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-hreflang.html](https://kishansavaliya.com/magento-2-hreflang.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-hreflang/issues)
 
